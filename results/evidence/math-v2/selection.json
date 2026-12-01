@@ -1,0 +1,6 @@
+{
+  "adapter": "outputs/grpo_trials/math-v2/g4/checkpoint-10",
+  "arm": "g4",
+  "step": 10,
+  "accuracy": 0.4411764705882353
+}

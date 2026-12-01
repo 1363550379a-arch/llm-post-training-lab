@@ -1,0 +1,782 @@
+{
+  "split": "pilot",
+  "model": "outputs/math_sft_merged",
+  "adapter": null,
+  "draws": 4,
+  "max_new": 128,
+  "seed": 42,
+  "n": 128,
+  "seconds": 3078.5306315000053,
+  "tokens": 49768,
+  "rows": [
+    {
+      "index": 28,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 400
+    },
+    {
+      "index": 647,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 436
+    },
+    {
+      "index": 917,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 407
+    },
+    {
+      "index": 683,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 475
+    },
+    {
+      "index": 824,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 493
+    },
+    {
+      "index": 711,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 410
+    },
+    {
+      "index": 304,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 461
+    },
+    {
+      "index": 272,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 456
+    },
+    {
+      "index": 345,
+      "hits": 3,
+      "legacy_hits": 3,
+      "tokens": 291
+    },
+    {
+      "index": 745,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 250
+    },
+    {
+      "index": 783,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 512
+    },
+    {
+      "index": 808,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 246
+    },
+    {
+      "index": 544,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 450
+    },
+    {
+      "index": 608,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 145
+    },
+    {
+      "index": 866,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 362
+    },
+    {
+      "index": 177,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 370
+    },
+    {
+      "index": 508,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 262
+    },
+    {
+      "index": 49,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 437
+    },
+    {
+      "index": 587,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 135
+    },
+    {
+      "index": 639,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 459
+    },
+    {
+      "index": 36,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 397
+    },
+    {
+      "index": 631,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 425
+    },
+    {
+      "index": 454,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 428
+    },
+    {
+      "index": 174,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 426
+    },
+    {
+      "index": 792,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 385
+    },
+    {
+      "index": 110,
+      "hits": 3,
+      "legacy_hits": 3,
+      "tokens": 374
+    },
+    {
+      "index": 703,
+      "hits": 3,
+      "legacy_hits": 3,
+      "tokens": 321
+    },
+    {
+      "index": 559,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 264
+    },
+    {
+      "index": 502,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 432
+    },
+    {
+      "index": 105,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 353
+    },
+    {
+      "index": 697,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 396
+    },
+    {
+      "index": 629,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 320
+    },
+    {
+      "index": 821,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 211
+    },
+    {
+      "index": 509,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 384
+    },
+    {
+      "index": 180,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 352
+    },
+    {
+      "index": 588,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 276
+    },
+    {
+      "index": 515,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 456
+    },
+    {
+      "index": 422,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 243
+    },
+    {
+      "index": 227,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 343
+    },
+    {
+      "index": 501,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 431
+    },
+    {
+      "index": 799,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 486
+    },
+    {
+      "index": 16,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 504
+    },
+    {
+      "index": 713,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 436
+    },
+    {
+      "index": 577,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 253
+    },
+    {
+      "index": 152,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 441
+    },
+    {
+      "index": 456,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 434
+    },
+    {
+      "index": 632,
+      "hits": 2,
+      "legacy_hits": 3,
+      "tokens": 377
+    },
+    {
+      "index": 277,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 486
+    },
+    {
+      "index": 53,
+      "hits": 3,
+      "legacy_hits": 3,
+      "tokens": 292
+    },
+    {
+      "index": 327,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 462
+    },
+    {
+      "index": 84,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 450
+    },
+    {
+      "index": 381,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 413
+    },
+    {
+      "index": 582,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 480
+    },
+    {
+      "index": 873,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 363
+    },
+    {
+      "index": 392,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 347
+    },
+    {
+      "index": 184,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 456
+    },
+    {
+      "index": 463,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 467
+    },
+    {
+      "index": 715,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 301
+    },
+    {
+      "index": 193,
+      "hits": 3,
+      "legacy_hits": 3,
+      "tokens": 400
+    },
+    {
+      "index": 636,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 339
+    },
+    {
+      "index": 863,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 444
+    },
+    {
+      "index": 299,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 334
+    },
+    {
+      "index": 476,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 359
+    },
+    {
+      "index": 316,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 494
+    },
+    {
+      "index": 895,
+      "hits": 0,
+      "legacy_hits": 1,
+      "tokens": 483
+    },
+    {
+      "index": 539,
+      "hits": 3,
+      "legacy_hits": 3,
+      "tokens": 271
+    },
+    {
+      "index": 485,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 309
+    },
+    {
+      "index": 532,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 382
+    },
+    {
+      "index": 910,
+      "hits": 3,
+      "legacy_hits": 3,
+      "tokens": 260
+    },
+    {
+      "index": 728,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 485
+    },
+    {
+      "index": 92,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 270
+    },
+    {
+      "index": 472,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 462
+    },
+    {
+      "index": 564,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 502
+    },
+    {
+      "index": 249,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 335
+    },
+    {
+      "index": 24,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 381
+    },
+    {
+      "index": 812,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 293
+    },
+    {
+      "index": 293,
+      "hits": 1,
+      "legacy_hits": 0,
+      "tokens": 359
+    },
+    {
+      "index": 796,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 432
+    },
+    {
+      "index": 709,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 305
+    },
+    {
+      "index": 778,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 422
+    },
+    {
+      "index": 360,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 346
+    },
+    {
+      "index": 436,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 340
+    },
+    {
+      "index": 33,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 512
+    },
+    {
+      "index": 729,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 469
+    },
+    {
+      "index": 411,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 431
+    },
+    {
+      "index": 503,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 398
+    },
+    {
+      "index": 320,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 404
+    },
+    {
+      "index": 325,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 278
+    },
+    {
+      "index": 366,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 459
+    },
+    {
+      "index": 760,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 389
+    },
+    {
+      "index": 333,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 512
+    },
+    {
+      "index": 769,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 478
+    },
+    {
+      "index": 85,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 293
+    },
+    {
+      "index": 232,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 512
+    },
+    {
+      "index": 664,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 249
+    },
+    {
+      "index": 375,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 382
+    },
+    {
+      "index": 202,
+      "hits": 4,
+      "legacy_hits": 4,
+      "tokens": 169
+    },
+    {
+      "index": 626,
+      "hits": 3,
+      "legacy_hits": 3,
+      "tokens": 346
+    },
+    {
+      "index": 385,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 308
+    },
+    {
+      "index": 753,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 283
+    },
+    {
+      "index": 31,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 272
+    },
+    {
+      "index": 201,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 302
+    },
+    {
+      "index": 884,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 386
+    },
+    {
+      "index": 700,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 400
+    },
+    {
+      "index": 330,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 490
+    },
+    {
+      "index": 750,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 282
+    },
+    {
+      "index": 398,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 512
+    },
+    {
+      "index": 290,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 344
+    },
+    {
+      "index": 475,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 512
+    },
+    {
+      "index": 313,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 422
+    },
+    {
+      "index": 457,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 495
+    },
+    {
+      "index": 262,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 492
+    },
+    {
+      "index": 852,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 403
+    },
+    {
+      "index": 869,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 380
+    },
+    {
+      "index": 581,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 468
+    },
+    {
+      "index": 770,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 390
+    },
+    {
+      "index": 393,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 416
+    },
+    {
+      "index": 506,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 485
+    },
+    {
+      "index": 423,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 435
+    },
+    {
+      "index": 236,
+      "hits": 2,
+      "legacy_hits": 2,
+      "tokens": 340
+    },
+    {
+      "index": 819,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 512
+    },
+    {
+      "index": 538,
+      "hits": 0,
+      "legacy_hits": 1,
+      "tokens": 502
+    },
+    {
+      "index": 630,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 461
+    },
+    {
+      "index": 837,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 366
+    },
+    {
+      "index": 668,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 388
+    },
+    {
+      "index": 256,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 498
+    },
+    {
+      "index": 493,
+      "hits": 1,
+      "legacy_hits": 1,
+      "tokens": 366
+    },
+    {
+      "index": 247,
+      "hits": 0,
+      "legacy_hits": 0,
+      "tokens": 448
+    }
+  ],
+  "train_sha256": "d343271bbba1d1cd83b53cc11ea3a6f4c0c0493e991888fcbaa7c97369419d3b"
+}

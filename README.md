@@ -34,6 +34,14 @@ flowchart LR
 
 **What the scores measure.** Preference ranking compares average response-token log likelihood. All three tuned policies made identical binary decisions on 51 validation pairs. The saved PPO adapter had zero LoRA B weights. The revised PPO code checks policy gradients, and awaits a fresh run. Math evaluation uses the first 200 official test questions, a required answer marker and a 128-token limit. The base model missed the marker on 195 examples. These measurements combine answer formatting, completion length and arithmetic.
 
+## GRPO checkpoint selection
+
+Seven ablations produced 21 checkpoints. Selection on 102 validation questions chose G=4, step 10 (45/102). On the same 200 GSM8K test questions, strict exact match was **1.5% for Base, 29.0% for Math SFT, 29.5% for historical GRPO and 31.0% for selected GRPO**. Relative to Math SFT, the selected model gained nine answers and lost five. The revised parser scored it at 30.5%.
+
+![GSM8K test results](results/figures/math_v2_test.png)
+
+[Scores and checkpoint selection](results/evidence/math-v2) · [Experiment report](docs/experiment_report.md)
+
 ## Reproduce
 
 Start from a clean project copy. Historical scripts write to fixed data and output paths. Create an environment with `python -m venv .venv`. Activate with `.\.venv\Scripts\Activate.ps1` on Windows or `source .venv/bin/activate` on Linux. Install a driver-compatible PyTorch first. The recorded GPU was an RTX 3060 Laptop (6 GiB), running PyTorch 2.5.1+cu121. Linux ROCm uses PyTorch’s CUDA device interface and remains untested here. [PyTorch installation](https://pytorch.org/get-started/locally/)

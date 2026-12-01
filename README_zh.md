@@ -32,6 +32,14 @@ flowchart LR
 
 偏好数据由 512 对 UltraFeedback 拆分得到，评估时比较候选回答平均 token 对数似然。PPO、DPO、SFT 逐对排序相同。检查保存张量发现 PPO 策略低秩增量为零，现已增加梯度检查，修订版本尚待训练验证。数学训练与验证共取 GSM8K train 的 1,024 题；测试取官方 test 前 200 题，使用 greedy 和 128 token 上限。Math SFT 净增 55 题，GRPO 再净增 1 题。Base 有 195 个输出缺少可提取答案，结果包含格式学习的贡献。
 
+## GRPO 消融与最终测试
+
+7 组消融共保存 21 个 checkpoint，按 102 道验证题的严格准确率及预设平局规则选中 G=4、第 10 步（45/102）。在相同 200 道 GSM8K 测试题上，Base、Math SFT、历史 GRPO、选定 GRPO 的严格准确率依次为 **1.5%、29.0%、29.5%、31.0%**。选定模型相对 Math SFT 多答对 9 题、少答对 5 题，净增 4 题；新版解析器计为 61/200。
+
+![GSM8K test results](results/figures/math_v2_test.png)
+
+[Scores and checkpoint selection](results/evidence/math-v2) · [Experiment report](docs/experiment_report.md)
+
 ## 复现
 
 在干净副本中运行，训练入口使用固定的默认输出目录。先执行 `python -m venv .venv`。Windows PowerShell 用 `.\.venv\Scripts\Activate.ps1`，Linux 用 `source .venv/bin/activate`。按驱动安装匹配的 PyTorch；历史环境为 2.5.1+cu121。ROCm 依赖对应的 HIP 构建，当前无实机结果。以下模块命令通用于两种系统。[PyTorch 安装说明](https://pytorch.org/get-started/locally/)

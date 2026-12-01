@@ -80,3 +80,28 @@ Math SFT 比 Base 提升 27.5 个百分点，相对 +1833.3%，极低的基线�
 以总奖励的组内方差是否大于零判断有效组。相同回答预算下，G=4 每组观察到的样本更多，组数减半，有效组仅净增 1 个。逐题核对命中 ID，G=4 相对 G=2 新增 7 题、丢失 7 题；相对 Math SFT 新增 6 题、丢失 5 题。单种子和有限样本不足以推断两种设置在总体上等效。下一步可固定 G=4 检验更长的生成预算，此处只报告已完成的两个历史实验。
 
 [对照图](../results/figures/grpo_g2_g4.png) · [汇总数据](../results/evidence/grpo_g2_g4.csv) · [G=2 日志](../results/evidence/grpo.csv) · [G=4 日志](../results/evidence/grpo_g4_metrics.csv) · [首次评估命中 ID](../results/evidence/evaluations.json) · [G=4 评估命中 ID](../results/evidence/grpo_g4_eval.json)
+
+## math-v2：验证选模与最终测试
+
+从同一 Math SFT 初始化，比较采样数、生成长度、温度、难度筛选和动态补采。7 组各训练 30 步，每 10 步保存 checkpoint。训练集用于难度筛选，102 道验证题用于选模，最终对固定 200 道测试题使用相同提示、贪心解码和 128-token 上限。严格口径并列最高为 45/102，按预设规则选中 G=4、第 10 步。
+
+|模型|严格解析|新版解析|
+|---|---:|---:|
+|Base|3/200|6/200|
+|Math SFT|58/200|58/200|
+|历史 GRPO|59/200|59/200|
+|选定 GRPO|62/200|61/200|
+
+选定模型比 Math SFT 净增 4 题（新增 9、丢失 5），比历史 GRPO 净增 3 题。固定 G=4，将训练生成上限从 64 增至 128 后，截断率从 75.0% 降到 26.7%，可提取答案从 37/120 增至 92/120。选定模型使用 64-token 训练上限。单训练种子、固定测试子集限制了结论的推广范围。
+
+[逐题成绩及选模记录](../results/evidence/math-v2) · [训练成本表](../results/evidence/math-v2/comparison.csv) · [消融图](../results/figures/math_v2_comparison.png)
+
+历史脚本为 scripts/train_grpo.py，新实验入口为 scripts/train_grpo_v2.py。准备数据与 Math SFT 基座后，从项目根目录执行以下命令。Train 使用新目录，并先运行难度采样；首次复现实验还需要历史 GRPO 适配器用于 previous 对照。
+
+```powershell
+python -m scripts.grpo_study Train --study reproduction
+python -m scripts.grpo_score val --model outputs/math_sft_merged --out results/grpo_studies/reproduction/val-math_sft.json
+python -m scripts.grpo_study Validate --study reproduction
+python -m scripts.grpo_study Test --study reproduction
+python -m scripts.grpo_study Plot --study reproduction
+```
